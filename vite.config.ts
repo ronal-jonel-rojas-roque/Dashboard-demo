@@ -11,5 +11,5 @@ export default defineConfig({
       gzipSize: true,
       filename: "stats.html",
     }),],
-  base: "/Dashboard-demo/",
+  base: 'https://ronal-jonel-rojas-roque.github.io/Dashboard-demo'
 })
