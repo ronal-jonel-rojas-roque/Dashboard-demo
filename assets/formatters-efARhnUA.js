@@ -1,0 +1,1 @@
+function e(e,t){switch(t){case`currency`:return e>=1e6?`$${(e/1e6).toFixed(1)}M`:e>=1e3?`$${(e/1e3).toFixed(1)}K`:`$${e.toFixed(2)}`;case`percent`:return`${e.toFixed(2)}%`;default:return e>=1e6?`${(e/1e6).toFixed(1)}M`:e>=1e3?`${(e/1e3).toFixed(1)}K`:e.toString()}}export{e as t};
