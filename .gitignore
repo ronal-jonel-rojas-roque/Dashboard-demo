@@ -1,0 +1,39 @@
+
+```gitignore
+# dependencies
+node_modules/
+
+# production
+dist/
+
+# environment variables
+.env
+.env.*
+!.env.example
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# temporary files
+*.log
+*.tmp
+
+# Vite cache
+.vite/
+
+# Test coverage
+coverage/
+
+# Build analysis
+stats.html
